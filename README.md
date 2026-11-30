@@ -78,7 +78,7 @@ Means are over all 550 turns, including three Tier 2 turns whose similarity is r
 Mean TF-IDF similarity between consecutive sub-queries is 0.257 (turns 1–2), 0.247 (turns 2–3) and 0.243 (turns 3–4). The decrease is not statistically reliable (*p* = 0.56).
 
 <p align="center">
-  <img src="fig/figure3_keyword_drift.png" alt="Similarity between consecutive sub-queries" width="700"/>
+  <img src="fig/figure3_corrected.png" alt="Similarity between consecutive sub-queries" width="700"/>
 </p>
 
 ---
@@ -177,7 +177,7 @@ rag-degradation-paper/
 ├── fig/                                                         # Figures
 │   ├── figure1_context_growth.png                               # Context length growth across turns
 │   ├── figure2_retrieval_quality.png                            # Retrieval similarity across turns
-│   ├── figure3_keyword_drift.png                                # Consecutive sub-query similarity
+│   ├── figure3_corrected.png                                    # Consecutive sub-query similarity
 │   ├── figure4_scatter.png                                      # Context length vs retrieval similarity
 │   └── figure5_roc_curve.png                                    # Estimator ROC curve
 └── README.md                                                    # This file
